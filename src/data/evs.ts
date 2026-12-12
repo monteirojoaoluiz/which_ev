@@ -15,8 +15,8 @@ export interface ElectricVehicle {
 
 // Data source: https://ev-database.org/nl/
 // Locale: Netherlands (nl), current availability only
-// Generated at: 2026-12-04T22:14:18.521Z
-export const EV_DATABASE_UPDATED_AT = '2026-12-04T22:14:18.521Z'
+// Generated at: 2026-12-12T07:18:24.932Z
+export const EV_DATABASE_UPDATED_AT = '2026-12-12T07:18:24.932Z'
 export const EV_DATABASE: ElectricVehicle[] = [
   {
     "id": "3729",
@@ -227,8 +227,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "MG MG4 Urban Comfort Standard Range",
     "imageUrl": "https://ev-database.org/img/auto/MG_MG4_Urban_2026/MG_MG4_Urban_2026-01-thumb.jpg",
     "priceEur": 25950,
-    "rangeKm": 255,
-    "oneStopRangeKm": 273,
+    "rangeKm": 280,
+    "oneStopRangeKm": 296,
     "cargoLiters": 577,
     "fastChargeKw": 65,
     "driveType": "FWD",
@@ -239,8 +239,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "CUPRA Raval 85 kW - 37 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Cupra_Raval_2026/Cupra_Raval_2026-01-thumb.jpg",
     "priceEur": 25990,
-    "rangeKm": 240,
-    "oneStopRangeKm": 226,
+    "rangeKm": 255,
+    "oneStopRangeKm": 240,
     "cargoLiters": 441,
     "fastChargeKw": 30,
     "driveType": "FWD",
@@ -407,8 +407,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "CUPRA Raval 99 kW - 37 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Cupra_Raval_2026/Cupra_Raval_2026-01-thumb.jpg",
     "priceEur": 27990,
-    "rangeKm": 240,
-    "oneStopRangeKm": 271,
+    "rangeKm": 250,
+    "oneStopRangeKm": 288,
     "cargoLiters": 441,
     "fastChargeKw": 70,
     "driveType": "FWD",
@@ -455,8 +455,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "MG MG4 Urban Comfort Long Range",
     "imageUrl": "https://ev-database.org/img/auto/MG_MG4_Urban_2026/MG_MG4_Urban_2026-01-thumb.jpg",
     "priceEur": 28950,
-    "rangeKm": 320,
-    "oneStopRangeKm": 322,
+    "rangeKm": 345,
+    "oneStopRangeKm": 352,
     "cargoLiters": 577,
     "fastChargeKw": 75,
     "driveType": "FWD",
@@ -695,8 +695,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "MG MG4 Urban Premium Long Range",
     "imageUrl": "https://ev-database.org/img/auto/MG_MG4_Urban_2026/MG_MG4_Urban_2026-01-thumb.jpg",
     "priceEur": 31950,
-    "rangeKm": 320,
-    "oneStopRangeKm": 322,
+    "rangeKm": 345,
+    "oneStopRangeKm": 352,
     "cargoLiters": 568,
     "fastChargeKw": 75,
     "driveType": "FWD",
@@ -779,8 +779,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "CUPRA Raval 155 kW - 52 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Cupra_Raval_2026/Cupra_Raval_2026-01-thumb.jpg",
     "priceEur": 32990,
-    "rangeKm": 330,
-    "oneStopRangeKm": 354,
+    "rangeKm": 345,
+    "oneStopRangeKm": 377,
     "cargoLiters": 441,
     "fastChargeKw": 95,
     "driveType": "FWD",
@@ -1555,18 +1555,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3725/Audi-A2-e-tron-125-kW---50-kWh"
   },
   {
-    "id": "1791",
-    "name": "DS Automobiles DS 3 E-Tense",
-    "imageUrl": "https://ev-database.org/img/auto/DS_3_2023/DS_3_2023-01-thumb.jpg",
-    "priceEur": 38990,
-    "rangeKm": 300,
-    "oneStopRangeKm": 322,
-    "cargoLiters": 350,
-    "fastChargeKw": 79,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/1791/DS-Automobiles-DS-3-E-Tense"
-  },
-  {
     "id": "3584",
     "name": "Zeekr X Core RWD",
     "imageUrl": "https://ev-database.org/img/auto/Zeekr_X_2023/Zeekr_X_2023-01-thumb.jpg",
@@ -1577,6 +1565,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 65,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3584/Zeekr-X-Core-RWD"
+  },
+  {
+    "id": "1791",
+    "name": "DS Automobiles DS 3 E-Tense",
+    "imageUrl": "https://ev-database.org/img/auto/DS_3_2023/DS_3_2023-01-thumb.jpg",
+    "priceEur": 38990,
+    "rangeKm": 300,
+    "oneStopRangeKm": 322,
+    "cargoLiters": 350,
+    "fastChargeKw": 79,
+    "driveType": "FWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/1791/DS-Automobiles-DS-3-E-Tense"
   },
   {
     "id": "1904",
@@ -1687,40 +1687,16 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3726/Audi-A2-e-tron-140-kW---58-kWh"
   },
   {
-    "id": "3495",
-    "name": "Volkswagen ID.4 Pure",
-    "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID4_2024/Volkswagen_ID4_2024-01-thumb.jpg",
-    "priceEur": 39990,
-    "rangeKm": 340,
-    "oneStopRangeKm": 361,
-    "cargoLiters": 533,
-    "fastChargeKw": 95,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3495/Volkswagen-ID4-Pure"
-  },
-  {
     "id": "3510",
     "name": "CUPRA Raval VZ",
     "imageUrl": "https://ev-database.org/img/auto/Cupra_Raval_2026/Cupra_Raval_2026-01-thumb.jpg",
     "priceEur": 39990,
-    "rangeKm": 310,
-    "oneStopRangeKm": 334,
+    "rangeKm": 330,
+    "oneStopRangeKm": 354,
     "cargoLiters": 441,
     "fastChargeKw": 95,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3510/CUPRA-Raval-VZ"
-  },
-  {
-    "id": "3608",
-    "name": "CUPRA Tavascan 140 kW - 58 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/CUPRA_Tavascan_2027/CUPRA_Tavascan_2027-01-thumb.jpg",
-    "priceEur": 39990,
-    "rangeKm": 345,
-    "oneStopRangeKm": 363,
-    "cargoLiters": 540,
-    "fastChargeKw": 95,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3608/CUPRA-Tavascan-140-kW---58-kWh"
   },
   {
     "id": "3582",
@@ -1733,6 +1709,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 100,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3582/Geely-E5-Proplus"
+  },
+  {
+    "id": "3608",
+    "name": "CUPRA Tavascan 140 kW - 58 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/CUPRA_Tavascan_2027/CUPRA_Tavascan_2027-01-thumb.jpg",
+    "priceEur": 39990,
+    "rangeKm": 345,
+    "oneStopRangeKm": 363,
+    "cargoLiters": 540,
+    "fastChargeKw": 95,
+    "driveType": "RWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3608/CUPRA-Tavascan-140-kW---58-kWh"
   },
   {
     "id": "3825",
@@ -1759,18 +1747,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3480/Volvo-EX30-P5-Long-Range"
   },
   {
-    "id": "3288",
-    "name": "Kia PV5 Passenger 51.5 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Kia_PV5_Passenger/Kia_PV5_Passenger-01-thumb.jpg",
-    "priceEur": 39995,
-    "rangeKm": 245,
-    "oneStopRangeKm": 279,
-    "cargoLiters": 1330,
-    "fastChargeKw": 75,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3288/Kia-PV5-Passenger-515-kWh"
-  },
-  {
     "id": "3133",
     "name": "Toyota bZ4X FWD 57.7 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Toyota_bZ4X_2025/Toyota_bZ4X_2025-01-thumb.jpg",
@@ -1781,6 +1757,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 85,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3133/Toyota-bZ4X-FWD-577-kWh"
+  },
+  {
+    "id": "3288",
+    "name": "Kia PV5 Passenger 51.5 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Kia_PV5_Passenger/Kia_PV5_Passenger-01-thumb.jpg",
+    "priceEur": 39995,
+    "rangeKm": 245,
+    "oneStopRangeKm": 279,
+    "cargoLiters": 1330,
+    "fastChargeKw": 75,
+    "driveType": "FWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3288/Kia-PV5-Passenger-515-kWh"
   },
   {
     "id": "3879",
@@ -1915,18 +1903,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3585/Zeekr-X-Long-Range-RWD"
   },
   {
-    "id": "3669",
-    "name": "Kia EV4 Hatchback 81.4 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Kia_EV4_hatchback_2025/Kia_EV4_hatchback_2025-01-thumb.jpg",
-    "priceEur": 40995,
-    "rangeKm": 505,
-    "oneStopRangeKm": 528,
-    "cargoLiters": 435,
-    "fastChargeKw": 105,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3669/Kia-EV4-Hatchback-814-kWh"
-  },
-  {
     "id": "3638",
     "name": "Kia EV3 Long Range",
     "imageUrl": "https://ev-database.org/img/auto/Kia_EV3_2025/Kia_EV3_2025-01-thumb.jpg",
@@ -1937,6 +1913,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 105,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3638/Kia-EV3-Long-Range"
+  },
+  {
+    "id": "3669",
+    "name": "Kia EV4 Hatchback 81.4 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Kia_EV4_hatchback_2025/Kia_EV4_hatchback_2025-01-thumb.jpg",
+    "priceEur": 40995,
+    "rangeKm": 505,
+    "oneStopRangeKm": 528,
+    "cargoLiters": 435,
+    "fastChargeKw": 105,
+    "driveType": "FWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3669/Kia-EV4-Hatchback-814-kWh"
   },
   {
     "id": "3731",
@@ -2021,18 +2009,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 79,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3514/Abarth-600e-Competizione"
-  },
-  {
-    "id": "3465",
-    "name": "Peugeot e-408 58 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Peugeot_e-408_2026/Peugeot_e-408_2026-01-thumb.jpg",
-    "priceEur": 41950,
-    "rangeKm": 345,
-    "oneStopRangeKm": 367,
-    "cargoLiters": 468,
-    "fastChargeKw": 80,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3465/Peugeot-e-408-58-kWh"
   },
   {
     "id": "2003",
@@ -2167,18 +2143,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3569/Skoda-Enyaq-60"
   },
   {
-    "id": "2235",
-    "name": "Hyundai IONIQ 5 63 kWh RWD",
-    "imageUrl": "https://ev-database.org/img/auto/Hyundai_IONIQ5_2024/Hyundai_IONIQ5_2024-01-thumb.jpg",
-    "priceEur": 42995,
-    "rangeKm": 345,
-    "oneStopRangeKm": 423,
-    "cargoLiters": 577,
-    "fastChargeKw": 150,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/2235/Hyundai-IONIQ-5-63-kWh-RWD"
-  },
-  {
     "id": "3438",
     "name": "Hyundai IONIQ 6 63 kWh RWD",
     "imageUrl": "https://ev-database.org/img/auto/Hyundai_IONIQ6_2026/Hyundai_IONIQ6_2026-01-thumb.jpg",
@@ -2189,6 +2153,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 150,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3438/Hyundai-IONIQ-6-63-kWh-RWD"
+  },
+  {
+    "id": "2235",
+    "name": "Hyundai IONIQ 5 63 kWh RWD",
+    "imageUrl": "https://ev-database.org/img/auto/Hyundai_IONIQ5_2024/Hyundai_IONIQ5_2024-01-thumb.jpg",
+    "priceEur": 42995,
+    "rangeKm": 345,
+    "oneStopRangeKm": 423,
+    "cargoLiters": 577,
+    "fastChargeKw": 150,
+    "driveType": "RWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/2235/Hyundai-IONIQ-5-63-kWh-RWD"
   },
   {
     "id": "3684",
@@ -2299,18 +2275,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3475/BYD-ATTO-3-Evo-AWD-Excellence"
   },
   {
-    "id": "3598",
-    "name": "Volkswagen ID.7 59 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID7/Volkswagen_ID7-01-thumb.jpg",
-    "priceEur": 43990,
-    "rangeKm": 370,
-    "oneStopRangeKm": 424,
-    "cargoLiters": 532,
-    "fastChargeKw": 95,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3598/Volkswagen-ID7-59-kWh"
-  },
-  {
     "id": "3402",
     "name": "XPENG G6 RWD Standard Range",
     "imageUrl": "https://ev-database.org/img/auto/XPENG_G6_2025/XPENG_G6_2025-01-thumb.jpg",
@@ -2321,6 +2285,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 240,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3402/XPENG-G6-RWD-Standard-Range"
+  },
+  {
+    "id": "3598",
+    "name": "Volkswagen ID.7 59 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID7/Volkswagen_ID7-01-thumb.jpg",
+    "priceEur": 43990,
+    "rangeKm": 370,
+    "oneStopRangeKm": 424,
+    "cargoLiters": 532,
+    "fastChargeKw": 95,
+    "driveType": "RWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3598/Volkswagen-ID7-59-kWh"
   },
   {
     "id": "3394",
@@ -2465,18 +2441,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 90,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/2149/Peugeot-e-5008-73-kWh"
-  },
-  {
-    "id": "3875",
-    "name": "Volkswagen ID.4 Pro 77 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID4_2024/Volkswagen_ID4_2024-01-thumb.jpg",
-    "priceEur": 44990,
-    "rangeKm": 450,
-    "oneStopRangeKm": 486,
-    "cargoLiters": 533,
-    "fastChargeKw": 115,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3875/Volkswagen-ID4-Pro-77-kWh"
   },
   {
     "id": "3602",
@@ -2647,18 +2611,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/2185/Alfa-Romeo-Junior-Elettrica-54-kWh-Veloce"
   },
   {
-    "id": "3596",
-    "name": "Mazda CX-6e 78 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Mazda_CX-6e_2026/Mazda_CX-6e_2026-01-thumb.jpg",
-    "priceEur": 45990,
-    "rangeKm": 420,
-    "oneStopRangeKm": 479,
-    "cargoLiters": 548,
-    "fastChargeKw": 135,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3596/Mazda-CX-6e-78-kWh"
-  },
-  {
     "id": "3404",
     "name": "Tesla Model 3 Premium RWD",
     "imageUrl": "https://ev-database.org/img/auto/Tesla_Model_3_2024/Tesla_Model_3_2024-01-thumb.jpg",
@@ -2681,6 +2633,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 115,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3727/Audi-A2-e-tron-170-kW---79-kWh"
+  },
+  {
+    "id": "3596",
+    "name": "Mazda CX-6e 78 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Mazda_CX-6e_2026/Mazda_CX-6e_2026-01-thumb.jpg",
+    "priceEur": 45990,
+    "rangeKm": 410,
+    "oneStopRangeKm": 466,
+    "cargoLiters": 548,
+    "fastChargeKw": 135,
+    "driveType": "RWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3596/Mazda-CX-6e-78-kWh"
   },
   {
     "id": "3587",
@@ -3163,18 +3127,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/2315/Fiat-E-Scudo-Combi-L2-49-kWh"
   },
   {
-    "id": "3028",
-    "name": "Kia EV6 Long Range 2WD",
-    "imageUrl": "https://ev-database.org/img/auto/Kia_EV6_2024/Kia_EV6_2024-01-thumb.jpg",
-    "priceEur": 49495,
-    "rangeKm": 455,
-    "oneStopRangeKm": 565,
-    "cargoLiters": 542,
-    "fastChargeKw": 205,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3028/Kia-EV6-Long-Range-2WD"
-  },
-  {
     "id": "3489",
     "name": "Kia EV5 81.4 kWh AWD",
     "imageUrl": "https://ev-database.org/img/auto/Kia_EV5_2026/Kia_EV5_2026-01-thumb.jpg",
@@ -3185,6 +3137,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 115,
     "driveType": "AWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3489/Kia-EV5-814-kWh-AWD"
+  },
+  {
+    "id": "3028",
+    "name": "Kia EV6 Long Range 2WD",
+    "imageUrl": "https://ev-database.org/img/auto/Kia_EV6_2024/Kia_EV6_2024-01-thumb.jpg",
+    "priceEur": 49495,
+    "rangeKm": 455,
+    "oneStopRangeKm": 565,
+    "cargoLiters": 542,
+    "fastChargeKw": 205,
+    "driveType": "RWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3028/Kia-EV6-Long-Range-2WD"
   },
   {
     "id": "3628",
@@ -3223,18 +3187,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3483/Volvo-EX30-Cross-Country-P8-AWD"
   },
   {
-    "id": "2311",
-    "name": "Opel Vivaro Combi Electric 49 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Opel_Zafira-e_Life_2024/Opel_Zafira-e_Life_2024-01-thumb.jpg",
-    "priceEur": 49949,
-    "rangeKm": 160,
-    "oneStopRangeKm": 174,
-    "cargoLiters": 603,
-    "fastChargeKw": 78,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/2311/Opel-Vivaro-Combi-Electric-49-kWh"
-  },
-  {
     "id": "2303",
     "name": "Citroen e-Jumpy Combi M 49 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Citroen_e-SpaceTourer_2024/Citroen_e-SpaceTourer_2024-01-thumb.jpg",
@@ -3245,6 +3197,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 78,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/2303/Citroen-e-Jumpy-Combi-M-49-kWh"
+  },
+  {
+    "id": "2311",
+    "name": "Opel Vivaro Combi Electric 49 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Opel_Zafira-e_Life_2024/Opel_Zafira-e_Life_2024-01-thumb.jpg",
+    "priceEur": 49949,
+    "rangeKm": 160,
+    "oneStopRangeKm": 174,
+    "cargoLiters": 603,
+    "fastChargeKw": 78,
+    "driveType": "FWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/2311/Opel-Vivaro-Combi-Electric-49-kWh"
   },
   {
     "id": "3603",
@@ -3259,18 +3223,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3603/Volkswagen-ID7-Tourer-77-kWh"
   },
   {
-    "id": "3658",
-    "name": "Skoda Peaq 60",
-    "imageUrl": "https://ev-database.org/img/auto/Skoda_Peaq_2026/Skoda_Peaq_2026-01-thumb.jpg",
-    "priceEur": 49990,
-    "rangeKm": 355,
-    "oneStopRangeKm": 401,
-    "cargoLiters": 972,
-    "fastChargeKw": 95,
-    "driveType": "RWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3658/Skoda-Peaq-60"
-  },
-  {
     "id": "3832",
     "name": "Volkswagen ID. Tiguan Pro 4MOTION",
     "imageUrl": "https://ev-database.org/img/auto/Volkswagen_IDTiguan_2027/Volkswagen_IDTiguan_2027-01-thumb.jpg",
@@ -3281,6 +3233,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 115,
     "driveType": "AWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3832/Volkswagen-ID-Tiguan-Pro-4MOTION"
+  },
+  {
+    "id": "3658",
+    "name": "Skoda Peaq 60",
+    "imageUrl": "https://ev-database.org/img/auto/Skoda_Peaq_2026/Skoda_Peaq_2026-01-thumb.jpg",
+    "priceEur": 49990,
+    "rangeKm": 355,
+    "oneStopRangeKm": 401,
+    "cargoLiters": 972,
+    "fastChargeKw": 95,
+    "driveType": "RWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3658/Skoda-Peaq-60"
   },
   {
     "id": "3234",
@@ -3305,18 +3269,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 115,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3513/CUPRA-Born-VZ"
-  },
-  {
-    "id": "3497",
-    "name": "Volkswagen ID.4 Pro 4MOTION",
-    "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID4_2024/Volkswagen_ID4_2024-01-thumb.jpg",
-    "priceEur": 49990,
-    "rangeKm": 440,
-    "oneStopRangeKm": 478,
-    "cargoLiters": 533,
-    "fastChargeKw": 115,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3497/Volkswagen-ID4-Pro-4MOTION"
   },
   {
     "id": "3137",
@@ -3511,18 +3463,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3473/Mercedes-Benz-CLA-250"
   },
   {
-    "id": "2312",
-    "name": "Opel Vivaro Combi Electric XL 49 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Opel_Zafira-e_Life_2024/Opel_Zafira-e_Life_2024-01-thumb.jpg",
-    "priceEur": 51149,
-    "rangeKm": 160,
-    "oneStopRangeKm": 174,
-    "cargoLiters": 989,
-    "fastChargeKw": 78,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/2312/Opel-Vivaro-Combi-Electric-XL-49-kWh"
-  },
-  {
     "id": "2304",
     "name": "Citroen e-Jumpy Combi XL 49 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Citroen_e-SpaceTourer_2024/Citroen_e-SpaceTourer_2024-01-thumb.jpg",
@@ -3533,6 +3473,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 78,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/2304/Citroen-e-Jumpy-Combi-XL-49-kWh"
+  },
+  {
+    "id": "2312",
+    "name": "Opel Vivaro Combi Electric XL 49 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Opel_Zafira-e_Life_2024/Opel_Zafira-e_Life_2024-01-thumb.jpg",
+    "priceEur": 51149,
+    "rangeKm": 160,
+    "oneStopRangeKm": 174,
+    "cargoLiters": 989,
+    "fastChargeKw": 78,
+    "driveType": "FWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/2312/Opel-Vivaro-Combi-Electric-XL-49-kWh"
   },
   {
     "id": "2308",
@@ -3763,18 +3715,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3142/Smart-5-Proplus"
   },
   {
-    "id": "3433",
-    "name": "XPENG P7+ AWD Performance",
-    "imageUrl": "https://ev-database.org/img/auto/XPENG_P7_Plus_2026/XPENG_P7_Plus_2026-01-thumb.jpg",
-    "priceEur": 53990,
-    "rangeKm": 435,
-    "oneStopRangeKm": 579,
-    "cargoLiters": 573,
-    "fastChargeKw": 260,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3433/XPENG-P7plus-AWD-Performance"
-  },
-  {
     "id": "3276",
     "name": "XPENG G6 AWD Performance",
     "imageUrl": "https://ev-database.org/img/auto/XPENG_G6_2025/XPENG_G6_2025-01-thumb.jpg",
@@ -3799,18 +3739,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3590/Audi-Q4-e-tron-quattro-performance"
   },
   {
-    "id": "3572",
-    "name": "Skoda Enyaq RS",
-    "imageUrl": "https://ev-database.org/img/auto/Skoda_Enyaq_RS_2025/Skoda_Enyaq_RS_2025-01-thumb.jpg",
-    "priceEur": 53990,
-    "rangeKm": 450,
-    "oneStopRangeKm": 494,
-    "cargoLiters": 606,
-    "fastChargeKw": 115,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3572/Skoda-Enyaq-RS"
-  },
-  {
     "id": "3905",
     "name": "Zeekr 7X Core RWD",
     "imageUrl": "https://ev-database.org/img/auto/Zeekr_7X_2027/Zeekr_7X_2027-01-thumb.jpg",
@@ -3821,6 +3749,30 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 295,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3905/Zeekr-7X-Core-RWD"
+  },
+  {
+    "id": "3433",
+    "name": "XPENG P7+ AWD Performance",
+    "imageUrl": "https://ev-database.org/img/auto/XPENG_P7_Plus_2026/XPENG_P7_Plus_2026-01-thumb.jpg",
+    "priceEur": 53990,
+    "rangeKm": 435,
+    "oneStopRangeKm": 579,
+    "cargoLiters": 573,
+    "fastChargeKw": 260,
+    "driveType": "AWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3433/XPENG-P7plus-AWD-Performance"
+  },
+  {
+    "id": "3572",
+    "name": "Skoda Enyaq RS",
+    "imageUrl": "https://ev-database.org/img/auto/Skoda_Enyaq_RS_2025/Skoda_Enyaq_RS_2025-01-thumb.jpg",
+    "priceEur": 53990,
+    "rangeKm": 450,
+    "oneStopRangeKm": 494,
+    "cargoLiters": 606,
+    "fastChargeKw": 115,
+    "driveType": "AWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3572/Skoda-Enyaq-RS"
   },
   {
     "id": "3293",
@@ -3929,18 +3881,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 130,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3659/Skoda-Peaq-90"
-  },
-  {
-    "id": "3498",
-    "name": "Volkswagen ID.4 GTX",
-    "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID4_GTX_2024/Volkswagen_ID4_GTX_2024-01-thumb.jpg",
-    "priceEur": 54990,
-    "rangeKm": 420,
-    "oneStopRangeKm": 462,
-    "cargoLiters": 533,
-    "fastChargeKw": 120,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3498/Volkswagen-ID4-GTX"
   },
   {
     "id": "3396",
@@ -4063,18 +4003,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/1933/Zeekr-001-Long-Range-RWD"
   },
   {
-    "id": "3594",
-    "name": "Audi Q4 Sportback e-tron quattro performance",
-    "imageUrl": "https://ev-database.org/img/auto/Audi_Q4_Sportback_e-tron_2027/Audi_Q4_Sportback_e-tron_2027-01-thumb.jpg",
-    "priceEur": 55990,
-    "rangeKm": 420,
-    "oneStopRangeKm": 471,
-    "cargoLiters": 527,
-    "fastChargeKw": 120,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3594/Audi-Q4-Sportback-e-tron-quattro-performance"
-  },
-  {
     "id": "3634",
     "name": "Volkswagen ID. Buzz LWB Pro",
     "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID_Buzz_LWB/Volkswagen_ID_Buzz_LWB-01-thumb.jpg",
@@ -4085,6 +4013,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 130,
     "driveType": "RWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3634/Volkswagen-ID-Buzz-LWB-Pro"
+  },
+  {
+    "id": "3594",
+    "name": "Audi Q4 Sportback e-tron quattro performance",
+    "imageUrl": "https://ev-database.org/img/auto/Audi_Q4_Sportback_e-tron_2027/Audi_Q4_Sportback_e-tron_2027-01-thumb.jpg",
+    "priceEur": 55990,
+    "rangeKm": 420,
+    "oneStopRangeKm": 471,
+    "cargoLiters": 527,
+    "fastChargeKw": 120,
+    "driveType": "AWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3594/Audi-Q4-Sportback-e-tron-quattro-performance"
   },
   {
     "id": "3576",
@@ -4115,8 +4055,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "Hyundai STARIA Electric 84 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Hyundai_STARIA_Electric_2027/Hyundai_STARIA_Electric_2027-01-thumb.jpg",
     "priceEur": 56995,
-    "rangeKm": 310,
-    "oneStopRangeKm": 360,
+    "rangeKm": 330,
+    "oneStopRangeKm": 389,
     "cargoLiters": 855,
     "fastChargeKw": 170,
     "driveType": "FWD",
@@ -4259,8 +4199,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "Mercedes-Benz C 300 4MATIC",
     "imageUrl": "https://ev-database.org/img/auto/Mercedes_C_2026/Mercedes_C_2026-01-thumb.jpg",
     "priceEur": 58736,
-    "rangeKm": 505,
-    "oneStopRangeKm": 627,
+    "rangeKm": 515,
+    "oneStopRangeKm": 636,
     "cargoLiters": 571,
     "fastChargeKw": 165,
     "driveType": "AWD",
@@ -4279,18 +4219,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3247/MG-IM6-Long-Range"
   },
   {
-    "id": "2252",
-    "name": "Citroen e-SpaceTourer Standard 49 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Citroen_e-SpaceTourer_2024/Citroen_e-SpaceTourer_2024-01-thumb.jpg",
-    "priceEur": 58899,
-    "rangeKm": 160,
-    "oneStopRangeKm": 173,
-    "cargoLiters": 603,
-    "fastChargeKw": 74,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/2252/Citroen-e-SpaceTourer-Standard-49-kWh"
-  },
-  {
     "id": "2260",
     "name": "Opel Zafira Electric L2H1 49 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Opel_Zafira-e_Life_2024/Opel_Zafira-e_Life_2024-01-thumb.jpg",
@@ -4301,6 +4229,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 74,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/2260/Opel-Zafira-Electric-L2H1-49-kWh"
+  },
+  {
+    "id": "2252",
+    "name": "Citroen e-SpaceTourer Standard 49 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Citroen_e-SpaceTourer_2024/Citroen_e-SpaceTourer_2024-01-thumb.jpg",
+    "priceEur": 58899,
+    "rangeKm": 160,
+    "oneStopRangeKm": 173,
+    "cargoLiters": 603,
+    "fastChargeKw": 74,
+    "driveType": "FWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/2252/Citroen-e-SpaceTourer-Standard-49-kWh"
   },
   {
     "id": "2313",
@@ -4459,18 +4399,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3277/XPENG-G9-RWD-Standard-Range"
   },
   {
-    "id": "3610",
-    "name": "CUPRA Tavascan 250 kW - 77 kWh VZ",
-    "imageUrl": "https://ev-database.org/img/auto/CUPRA_Tavascan_2027/CUPRA_Tavascan_2027-01-thumb.jpg",
-    "priceEur": 59990,
-    "rangeKm": 435,
-    "oneStopRangeKm": 460,
-    "cargoLiters": 540,
-    "fastChargeKw": 115,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3610/CUPRA-Tavascan-250-kW---77-kWh-VZ"
-  },
-  {
     "id": "3632",
     "name": "Volkswagen ID. Buzz NWB Pro 4MOTION",
     "imageUrl": "https://ev-database.org/img/auto/Volkswagen_ID_Buzz/Volkswagen_ID_Buzz-01-thumb.jpg",
@@ -4481,6 +4409,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 115,
     "driveType": "AWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3632/Volkswagen-ID-Buzz-NWB-Pro-4MOTION"
+  },
+  {
+    "id": "3610",
+    "name": "CUPRA Tavascan 250 kW - 77 kWh VZ",
+    "imageUrl": "https://ev-database.org/img/auto/CUPRA_Tavascan_2027/CUPRA_Tavascan_2027-01-thumb.jpg",
+    "priceEur": 59990,
+    "rangeKm": 435,
+    "oneStopRangeKm": 460,
+    "cargoLiters": 540,
+    "fastChargeKw": 115,
+    "driveType": "AWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3610/CUPRA-Tavascan-250-kW---77-kWh-VZ"
   },
   {
     "id": "3651",
@@ -4783,18 +4723,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3693/Ford-e-Transit-Custom-Kombi-L2-160-kW-71-kWh"
   },
   {
-    "id": "3625",
-    "name": "DS Automobiles N°7 AWD Long Range",
-    "imageUrl": "https://ev-database.org/img/auto/DS_No7_2026/DS_No7_2026-01-thumb.jpg",
-    "priceEur": 62700,
-    "rangeKm": 500,
-    "oneStopRangeKm": 514,
-    "cargoLiters": 515,
-    "fastChargeKw": 135,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3625/DS-Automobiles-N7-AWD-Long-Range"
-  },
-  {
     "id": "1786",
     "name": "NIO ET5 Standard Range",
     "imageUrl": "https://ev-database.org/img/auto/NIO_ET5/NIO_ET5-01-thumb.jpg",
@@ -4805,6 +4733,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 110,
     "driveType": "AWD",
     "sourceUrl": "https://ev-database.org/nl/auto/1786/NIO-ET5-Standard-Range"
+  },
+  {
+    "id": "3625",
+    "name": "DS Automobiles N°7 AWD Long Range",
+    "imageUrl": "https://ev-database.org/img/auto/DS_No7_2026/DS_No7_2026-01-thumb.jpg",
+    "priceEur": 62700,
+    "rangeKm": 500,
+    "oneStopRangeKm": 514,
+    "cargoLiters": 515,
+    "fastChargeKw": 135,
+    "driveType": "AWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/3625/DS-Automobiles-N7-AWD-Long-Range"
   },
   {
     "id": "3235",
@@ -5063,8 +5003,8 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "name": "Mercedes-Benz C 400 4MATIC",
     "imageUrl": "https://ev-database.org/img/auto/Mercedes_C_2026/Mercedes_C_2026-01-thumb.jpg",
     "priceEur": 65875,
-    "rangeKm": 555,
-    "oneStopRangeKm": 679,
+    "rangeKm": 565,
+    "oneStopRangeKm": 693,
     "cargoLiters": 571,
     "fastChargeKw": 190,
     "driveType": "AWD",
@@ -5191,18 +5131,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/3654/Mercedes-Benz-GLC-300-4MATIC"
   },
   {
-    "id": "2262",
-    "name": "Opel Zafira Electric L2H1 75 kWh",
-    "imageUrl": "https://ev-database.org/img/auto/Opel_Zafira-e_Life_2024/Opel_Zafira-e_Life_2024-01-thumb.jpg",
-    "priceEur": 67899,
-    "rangeKm": 260,
-    "oneStopRangeKm": 245,
-    "cargoLiters": 603,
-    "fastChargeKw": 77,
-    "driveType": "FWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/2262/Opel-Zafira-Electric-L2H1-75-kWh"
-  },
-  {
     "id": "2254",
     "name": "Citroen e-SpaceTourer Standard 75 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Citroen_e-SpaceTourer_2024/Citroen_e-SpaceTourer_2024-01-thumb.jpg",
@@ -5213,6 +5141,18 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 77,
     "driveType": "FWD",
     "sourceUrl": "https://ev-database.org/nl/auto/2254/Citroen-e-SpaceTourer-Standard-75-kWh"
+  },
+  {
+    "id": "2262",
+    "name": "Opel Zafira Electric L2H1 75 kWh",
+    "imageUrl": "https://ev-database.org/img/auto/Opel_Zafira-e_Life_2024/Opel_Zafira-e_Life_2024-01-thumb.jpg",
+    "priceEur": 67899,
+    "rangeKm": 260,
+    "oneStopRangeKm": 245,
+    "cargoLiters": 603,
+    "fastChargeKw": 77,
+    "driveType": "FWD",
+    "sourceUrl": "https://ev-database.org/nl/auto/2262/Opel-Zafira-Electric-L2H1-75-kWh"
   },
   {
     "id": "3390",
@@ -6175,18 +6115,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "sourceUrl": "https://ev-database.org/nl/auto/2294/Mercedes-Benz-eVito-Tourer-L3-90-kWh"
   },
   {
-    "id": "3109",
-    "name": "BMW iX xDrive 45",
-    "imageUrl": "https://ev-database.org/img/auto/BMW_iX_2025/BMW_iX_2025-01-thumb.jpg",
-    "priceEur": 87030,
-    "rangeKm": 470,
-    "oneStopRangeKm": 490,
-    "cargoLiters": 500,
-    "fastChargeKw": 115,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3109/BMW-iX-xDrive-45"
-  },
-  {
     "id": "3813",
     "name": "Volkswagen e-Caravelle L2 210 kW 4MOTION 71 kWh",
     "imageUrl": "https://ev-database.org/img/auto/Volkswagen_e-Caravelle/Volkswagen_e-Caravelle-01-thumb.jpg",
@@ -6437,18 +6365,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 267,
     "driveType": "AWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3182/Audi-e-tron-GT-quattro"
-  },
-  {
-    "id": "3110",
-    "name": "BMW iX xDrive 60",
-    "imageUrl": "https://ev-database.org/img/auto/BMW_iX_2025/BMW_iX_2025-01-thumb.jpg",
-    "priceEur": 100527,
-    "rangeKm": 525,
-    "oneStopRangeKm": 554,
-    "cargoLiters": 500,
-    "fastChargeKw": 150,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3110/BMW-iX-xDrive-60"
   },
   {
     "id": "3577",
@@ -6833,18 +6749,6 @@ export const EV_DATABASE: ElectricVehicle[] = [
     "fastChargeKw": 290,
     "driveType": "AWD",
     "sourceUrl": "https://ev-database.org/nl/auto/3486/Porsche-Cayenne-S-Electric"
-  },
-  {
-    "id": "3111",
-    "name": "BMW iX M70 xDrive",
-    "imageUrl": "https://ev-database.org/img/auto/BMW_iX_M70_2025/BMW_iX_M70_2025-01-thumb.jpg",
-    "priceEur": 132040,
-    "rangeKm": 500,
-    "oneStopRangeKm": 524,
-    "cargoLiters": 500,
-    "fastChargeKw": 150,
-    "driveType": "AWD",
-    "sourceUrl": "https://ev-database.org/nl/auto/3111/BMW-iX-M70-xDrive"
   },
   {
     "id": "2111",
